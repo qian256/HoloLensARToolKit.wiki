@@ -3,9 +3,9 @@ Coordinate Systems of HoloLensARToolKit
 ## Coordinate System of Unity3D
 [Unity3D](https://unity3d.com/) uses **left-hand coordinate systems** to define transformations. Yes, it is.
 
-![Unity Coordinate System](https://cloud.githubusercontent.com/assets/8185982/22193272/33ae4e30-e108-11e6-92e5-2f9c56c4e4a8.png)
+![Unity Coordinate System](https://cloud.githubusercontent.com/assets/8185982/22216525/73c9539c-e16d-11e6-8875-536fba123d06.png)
 
-The above is a screenshot of a Unity transformation. Clearly, the x, y, z axis are following left-land rules. In addition, rotation along axis is applied **clockwise**, unlike counter-clockwise in right-hand coordinate systems. If you are accustomed to right-hand coordinate systems as I do, please pay more attention when working with raw 4x4 matrices.
+The above is a screenshot of a Unity transformation. The x, y, z axis directions are visualized with different colors, and are following left-land rules. In addition, rotation along axis is applied **clockwise**, unlike counter-clockwise in right-hand coordinate systems. If you are accustomed to right-hand coordinate systems as I do, please pay more attention when working with raw 4x4 matrices.
 
 
 
@@ -26,12 +26,13 @@ In this project, left-hand coordinate system is applied **everywhere**. That mea
 ### Single Pattern Marker
 Hiro marker and Kanji marker are examples of single pattern marker. They are defined using binary files.
 
-TODO
+The coordinate system associated with a single pattern marker looks like this:
+![Single Pattern Marker Coordinates](https://cloud.githubusercontent.com/assets/8185982/22216523/73c5193a-e16d-11e6-83d0-8b5439007a36.png)
 
-#### Single Matrix Marker
+
+### Single Matrix Marker
 Single matrix marker is pre-defined in ARToolKit. User is only required to provide the ID and type of matrix code associated when using them in applications. The coordinate system associated with a matrix marker looks like this:
-
-TODO
+![Single Matrix Marker Coordinates](https://cloud.githubusercontent.com/assets/8185982/22216526/73ccf60a-e16d-11e6-8577-35c54deaf62b.png)
 
 
 ### Multi Matrix Marker
@@ -44,8 +45,7 @@ Multi-matrix marker is useful for robust tracking, thus is much more useful for 
 The transformation field in the configuration file is also left-handed, which is different from original ARToolKit. That is to say, you have to modify the marker configuration file you used before.
 
 For example, for a **multi-barcode-4x3** configuration, the coordinate system of the multi-marker looks like this:
-
-TODO
+![Multi Matrix Marker Coordinates](https://cloud.githubusercontent.com/assets/8185982/22216524/73c68932-e16d-11e6-887d-8ceb3eb3f4bf.png)
 
 Thus, the transformation field of marker 0 (top-left), will be:
 ```
